@@ -1,0 +1,23 @@
+# Email Data Pipeline - Dependencies
+# Install: pip install -r requirements.txt
+
+# Outlook COM automation (Windows only)
+pywin32>=306
+
+# Excel audit log with concurrent access
+openpyxl>=3.1.2
+
+# Oracle DB via SQLAlchemy
+sqlalchemy>=2.0
+cx_Oracle>=8.3
+
+# Bloomberg Terminal API
+# Install separately: pip install blpapi
+# Requires Bloomberg Terminal running locally
+
+# HTTP for Power Automate webhook
+requests>=2.31
+
+# Optional: for testing without full infrastructure
+# pytest>=7.4
+# faker>=18.0
